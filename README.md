@@ -4,9 +4,11 @@
   <a href="https://www.linkedin.com/in/facundomendez7"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FacundoMendez/FacundoMendez/main/assets/linkedin-dark.svg"><img alt="LinkedIn" src="https://raw.githubusercontent.com/FacundoMendez/FacundoMendez/main/assets/linkedin-light.svg" height="40"></picture></a>
 </p>
 
-I'm a **Senior Frontend Engineer** from La Plata, Argentina. I build web products with React, Next.js and TypeScript, from component architecture and design systems to real-time data, API integrations and tests. When the product needs it, I also work on the backend with Node.js, Supabase and PostgreSQL.
+**Senior Frontend Engineer** with 6 years of experience building production web products with React, Next.js and TypeScript, from component architecture and design systems to API integrations and testing, plus backend and database experience with Node.js, Supabase and PostgreSQL.
 
-I co-founded Ringo and CryptoCup, and I've worked remotely with startups in the United States on payments, AI agents and Web3.
+Detail-oriented in implementing designs, focused on pixel-perfect, accessible interfaces that stay consistent across brands and devices. Used to working both independently and as part of cross-functional teams with product, design and backend, with active involvement in product definition.
+
+Co-founder of two products, with a track record at US startups and projects in fintech, e-commerce and Web3.
 
 ### Experience
 
